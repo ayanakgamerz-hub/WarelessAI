@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+data/processed/
+data/demo/*.csv
+.notebook_checkpoints/
+.vscode/
+.DS_Store
