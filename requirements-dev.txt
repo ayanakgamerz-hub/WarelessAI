@@ -1,0 +1,18 @@
+# WarelessAI - Development dependencies
+# Includes testing, linting, and documentation tools
+
+-r requirements.txt
+
+# Code quality
+black==24.8.0
+flake8==7.1.1
+isort==5.13.2
+mypy==1.11.2
+
+# Testing
+pytest-xdist==3.6.1
+pytest-timeout==2.1.0
+
+# Documentation
+sphinx==7.3.7
+sphinx-rtd-theme==2.0.0
